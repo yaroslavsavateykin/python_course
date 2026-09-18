@@ -6,7 +6,6 @@
 Выведите их в порядке, обратном лексикографическому.
 
 Ограничения:
-
         1<=n<=9
 """
 
@@ -42,3 +41,5 @@ for test in tests:
     assert main(test["input"]) == test["output"]
 
 print("Succesful completion!")
+
+# print(main(3))
